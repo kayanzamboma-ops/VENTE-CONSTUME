@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Validation | Élégance Suit</title>
+<link rel="stylesheet" href="Style1.css">
+<header class="navbar">
+    <div class="logo">ÉLÉGANCE SUIT</div>
+   <header class="navbar">
+    <div class="logo"></div>
+    <nav>
+         <a href="index.html">Accueil</a>
+         <a href="NOS PRODUITS.html">Collections</a>
+         <a href="apropos.html">À propos</a>
+         <a href="contact.html">Contact</a>
+
+    </nav>
+</header>
+</header>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+   
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+/* BODY */
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#000000,#1f1f1f);
+color:white;
+overflow:hidden;
+}
+
+/* CARD CONTAINER */
+.container{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+padding:50px 40px;
+border-radius:25px;
+width:400px;
+box-shadow:0 25px 50px rgba(0,0,0,0.6);
+animation:fadeIn 1.2s ease;
+}
+
+/* TITLE */
+.container h2{
+text-align:center;
+margin-bottom:30px;
+font-weight:700;
+letter-spacing:1px;
+color:#d4af37;
+}
+
+/* INPUT */
+.input-group{
+position:relative;
+margin-bottom:20px;
+}
+
+.input-group input{
+width:100%;
+padding:14px 15px;
+border:none;
+border-radius:30px;
+outline:none;
+background:rgba(255,255,255,0.1);
+color:white;
+transition:0.3s;
+}
+
+.input-group input:focus{
+border:2px solid #d4af37;
+background:rgba(255,255,255,0.15);
+}
+
+/* BUTTON */
+button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:30px;
+background:#d4af37;
+font-weight:600;
+cursor:pointer;
+transition:0.4s;
+}
+
+button:hover{
+background:white;
+transform:scale(1.05);
+}
+
+/* SUCCESS MESSAGE */
+.success{
+text-align:center;
+margin-top:15px;
+font-size:14px;
+color:#4cff4c;
+display:none;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* RESPONSIVE */
+@media(max-width:500px){
+.container{
+width:90%;
+padding:40px 20px;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+<h2>Finaliser votre commande</h2>
+
+<form id="orderForm">
+
+<div class="input-group">
+<input type="text" placeholder="Nom complet" required>
+</div>
+
+<div class="input-group">
+<input type="text" placeholder="Pays" required>
+</div>
+
+<div class="input-group">
+<input type="text" placeholder="Numéro Téléphone" required>
+</div>
+
+<div class="input-group">
+<input type="text" placeholder="Nom du costume choisi" required>
+</div>
+
+<button type="submit">Confirmer la commande</button>
+
+<div class="success" id="successMessage">
+✔ Commande envoyée avec succès !
+</div>
+
+</form>
+
+</div>
+
+<script>
+
+document.getElementById("orderForm").addEventListener("submit", function(e){
+e.preventDefault();
+
+document.getElementById("successMessage").style.display = "block";
+
+setTimeout(function(){
+document.getElementById("successMessage").style.display = "none";
+},3000);
+
+});
+
+</script>
+
+</body>
+</html>

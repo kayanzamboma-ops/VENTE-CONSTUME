@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Élégance Suit</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.9);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+color:#d4af37;
+font-weight:700;
+letter-spacing:2px;
+}
+
+.navbar nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:0.3s;
+}
+
+.navbar nav a:hover{
+color:#d4af37;
+}
+
+/* CONTACT SECTION */
+.contact{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:150px 20px 80px 20px;
+}
+
+.contact-container{
+display:flex;
+gap:60px;
+width:100%;
+max-width:1100px;
+}
+
+/* LEFT INFO */
+.contact-info{
+flex:1;
+}
+
+.contact-info h1{
+font-size:40px;
+margin-bottom:20px;
+color:#d4af37;
+}
+
+.contact-info p{
+opacity:0.7;
+margin-bottom:20px;
+line-height:1.6;
+}
+
+.info-box{
+margin-bottom:20px;
+}
+
+/* FORM */
+.contact-form{
+flex:1;
+background:#1a1a1a;
+padding:40px;
+border-radius:20px;
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+.contact-form h2{
+margin-bottom:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+margin-bottom:15px;
+padding:12px;
+border:none;
+border-radius:25px;
+background:#2a2a2a;
+color:white;
+outline:none;
+}
+
+.contact-form textarea{
+resize:none;
+height:120px;
+border-radius:15px;
+}
+
+.contact-form button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:30px;
+background:#d4af37;
+font-weight:600;
+cursor:pointer;
+transition:0.4s;
+}
+
+.contact-form button:hover{
+background:white;
+transform:scale(1.05);
+}
+
+/* SOCIAL */
+.social{
+margin-top:30px;
+display:flex;
+gap:15px;
+}
+
+.social a{
+width:40px;
+height:40px;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#1a1a1a;
+border-radius:50%;
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+.social a:hover{
+background:#d4af37;
+color:black;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.contact-container{
+flex-direction:column;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="navbar">
+<div class="logo">ÉLÉGANCE SUIT</div>
+<nav>
+<a href="index.html">Accueil</a>
+<a href="NOS PRODUITS.html">Collections</a>
+<a href="apropos.html">À propos</a>
+<a href="payement.html">Commander</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+</header>
+
+<section class="contact">
+
+<div class="contact-container">
+
+<div class="contact-info">
+<h1>Contactez-nous</h1>
+<p>Une question ? Un besoin spécifique ?  
+Notre équipe est disponible pour vous répondre rapidement.</p>
+
+<div class="info-box">
+<p>📍 Kinshasa, RDC</p>
+<p>📞 +243 000 000 000</p>
+<p>📧 contact@elegancesuit.com</p>
+</div>
+
+<div class="social">
+<a href="#">F</a>
+<a href="#">T</a>
+<a href="#">I</a>
+<a href="#">Y</a>
+</div>
+
+</div>
+
+<div class="contact-form">
+<h2>Envoyer un message</h2>
+
+<form id="contactForm">
+<input type="text" placeholder="Votre nom" required>
+<input type="email" placeholder="Votre email" required>
+<textarea placeholder="Votre message" required></textarea>
+<button type="submit">Envoyer</button>
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+e.preventDefault();
+alert("Message envoyé avec succès !");
+});
+</script>
+
+</body>
+</html>
